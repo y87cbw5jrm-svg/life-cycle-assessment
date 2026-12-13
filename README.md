@@ -1,5 +1,7 @@
 # Life Cycle Assessment: everyday products
 
+**Live site:** https://y87cbw5jrm-svg.github.io/life-cycle-assessment/
+
 This is the built site: `index.html` plus the compiled files in `assets/`. Its source code isn't included.
 
 ## Running it
